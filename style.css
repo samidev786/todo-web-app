@@ -1,0 +1,205 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+  
+    overflow-x: hidden;
+}
+.body-sub-div{
+    width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    background-image: url("https://img.freepik.com/premium-vector/realistic-luxury-background_23-2149337123.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+h2,p{
+    text-align: center;
+}
+.main-box{
+    width:fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #005c14;
+    padding: 1.2rem;
+    border-radius: 1rem;
+    box-shadow: inset 0px 0px 8px gold;
+    
+}
+#taskInput{
+width: 100% !important;
+}
+input,select{
+    font-size: 1rem !important;
+    border-radius: 0.7rem;
+    border:2px solid rgb(225, 225, 225) !important;
+}
+input{
+    padding: 0.6rem;
+}
+select{
+    padding: 0.7rem;
+}
+.btn{
+    font-size: 1rem !important;
+    background-color: #005c14 !important;
+    color: gold !important;
+    font-weight: 600 !important;
+    box-shadow: 0px 0px 5px gold;
+}
+input:hover{
+    border: 2px solid rgb(225, 225, 225) !important;
+}
+input:focus{
+    outline: none;
+    border: 2px solid rgb(225, 225, 225) !important;
+}
+input:active{
+    border: 2px solid rgb(225, 225, 225) !important;
+}
+#delBtn,#editBtn{
+    padding: 0.3rem;
+    width: 2rem;
+
+    text-align: center !important;
+    border-radius: 0.3rem;
+    border: none;
+    color: #fff;
+}
+/* ===== Task Container ===== */
+.task-div {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.task-div:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+
+/* ===== First Line: Checkbox + Task ===== */
+.check-and-task-div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.check-and-task-div input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #007bff; /* Premium blue accent */
+  cursor: pointer;
+}
+#taskContainer{
+ padding-left: 2rem;
+ padding-right: 2rem;
+}
+.task {
+  flex: 1;
+  font-size: 16px;
+  color: #333;
+  font-weight: 500;
+  margin: 0;
+  word-break: break-word;
+}
+
+/* ===== Second Line: Priority, Date & Buttons ===== */
+.btn-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #e0e0e0;
+  padding-top: 8px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Priority and Date Labels */
+.priority-span {
+  /* background: #ffb84d; */
+  color: #fff;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.date-span {
+  color: #666;
+  font-size: 13px;
+  margin-left: 10px;
+}
+
+/* ===== Buttons ===== */
+.btn-container button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #555;
+  font-size: 16px;
+  transition: color 0.2s ease;
+}
+
+.btn-container button:hover {
+  color: #007bff;
+}
+
+.btn-container i {
+  pointer-events: none;
+}
+#delBtn{
+    background-color: red;
+}
+#editBtn{
+    background-color: #007bff;
+}
+
+/* ===== Responsive Adjustments ===== */
+@media (max-width: 600px) {
+  .task-div {
+    padding: 12px 15px;
+  }
+
+  .priority-span, .date-span {
+    font-size: 12px;
+  }
+
+  .task {
+    font-size: 15px;
+  }
+}
+.line{
+    text-decoration: line-through;
+    color: #555;
+}
+.disabled{
+  background-color: #419dff !important;
+}
+.red{
+  background-color: red !important;
+}
+.green{
+  background-color: green !important;
+}
+.yellow{
+  background-color: rgb(222, 222, 0) !important;
+}
+
